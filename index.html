@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site Moderno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    // filepath: c:/Users/romai/SITE IBLC/index.html
+    // ...existing code...
+    document.querySelector('hero').addEventListener('click', function() {
+        window.location.href = 'pagina.html'; // Altere para o endereço desejado
+    });
+    </script>
+</script>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Igreja Batista de Lagoa do Carro</h1>
+      <ul class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção principal -->
+  <section id="inicio" class="hero">
+    <h2>Somos uma família pronta para receber a sua</h2>
+    <p>Vamos adorar ao Deus Senhor</p>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou desenvolvedor e este é meu primeiro site responsivo.</p>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contato">
+    <h2>Contato</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea placeholder="Sua mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - MeuSite</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
